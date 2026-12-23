@@ -5,7 +5,7 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>3.1.0</version>
+		<version>3.1.12</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.akorovai.springboot</groupId>
@@ -14,7 +14,7 @@
 	<name>ticket_booking_app</name>
 	<description>Ticket Booking App is a web-based application that allows users to conveniently reserve movie tickets at a multiplex. With real-time seat availability and a user-friendly interface, users can easily select their preferred movie, screening time, and seats. The application provides information about screening rooms, available seats, and ticket prices. It supports multiple ticket types, such as adult, student, and child, with automatic calculation of the total amount to pay. Experience hassle-free movie ticket reservations with Ticket Booking App.</description>
 	<properties>
-		<java.version>20</java.version>
+		<java.version>21</java.version>
 	</properties>
 	<dependencies>
 		<dependency>
